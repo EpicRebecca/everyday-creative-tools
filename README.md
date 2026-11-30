@@ -1,8 +1,13 @@
-# 🧰 Everyday Creative Tools
+<img src="./everyday.png" alt="Everyday Creative Tools" width="100%">
 
-*Curated by Rebecca Orlov, founder of Epic Playdate.*
+<p align="center">
+  <em>Curated by Rebecca Orlov, founder of Epic Playdate.</em>
+</p>
 
-A growing collection of practical digital tools for creative professionals, independent thinkers and non-technical builders.
+<p align="center">
+  A growing collection of practical digital tools for creative professionals, independent thinkers and non-technical builders.
+</p>
+
 
 ## Productivity & Organization
 
